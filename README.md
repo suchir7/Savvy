@@ -1,62 +1,53 @@
-<p align="center">
-  <img src="./savvy-final-frontend/assets/logo-mark.png" alt="Savvy logo" width="88" />
-</p>
+<div align="center">
 
-<h1 align="center">Savvy</h1>
-<p align="center"><strong>Your kitchen, in good hands.</strong></p>
-<p align="center">
-  An AI-powered food and household companion that helps you order thoughtfully, shop smarter, cook with what you have, and split shared costs.
-</p>
-<p align="center"><strong>Built for the Swiggy Food For Thought Challenge</strong></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Expo-SDK%2058-4630EB?logo=expo" alt="Expo SDK 58" />
-  <img src="https://img.shields.io/badge/React%20Native-0.88-20232A?logo=react" alt="React Native 0.88" />
-  <img src="https://img.shields.io/badge/Backend-Express-222222?logo=express" alt="Express backend" />
-  <img src="https://img.shields.io/badge/Database-Supabase-3ECF8E?logo=supabase&logoColor=white" alt="Supabase PostgreSQL" />
-  <img src="https://img.shields.io/badge/AI-Groq%20%2B%20Gemini-FF6428" alt="Groq and Gemini AI" />
-</p>
+# Savvy
 
-<table align="center">
-  <tr>
-    <td align="center"><strong>🍽️ Choose well</strong><br />Voice and chat ordering, ranked by value</td>
-    <td align="center"><strong>🧺 Waste less</strong><br />Shared pantry and recipe cross-checks</td>
-    <td align="center"><strong>🤝 Share fairly</strong><br />Household invites and bill splitting</td>
-  </tr>
-</table>
+### Your kitchen, in good hands.
+
+An AI-powered food and household companion that helps you order thoughtfully, shop smarter, cook with what you have, and split shared costs.
+
+Built for the **Swiggy Food For Thought Challenge**
+
+[![Download Android](https://img.shields.io/github/v/release/suchir7/Savvy?style=for-the-badge&label=Download%20Android&color=orange)](https://github.com/suchir7/Savvy/releases/latest)
+[![GitHub Stars](https://img.shields.io/github/stars/suchir7/Savvy?style=for-the-badge&color=yellow)](https://github.com/suchir7/Savvy/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/suchir7/Savvy?style=for-the-badge)](https://github.com/suchir7/Savvy/forks)
+
+[Explore Features](#core-features) · [Architecture](#system-architecture) · [Get Started](#local-development-setup) · [Contribute](#contributing)
+
+</div>
 
 ---
 
-## 📱 Download Savvy for Android
+## 🍽️ What is Savvy?
 
-Experience Savvy on your Android device!
+Everyday food decisions shouldn't be complicated.
 
-[![Download Savvy](https://img.shields.io/github/v/release/suchir7/Savvy?style=for-the-badge&label=Download%20Savvy&color=orange)](https://github.com/suchir7/Savvy/releases/latest)
+Savvy brings food ordering, grocery shopping, recipe discovery, pantry management, and household expenses together through an AI-powered mobile companion.
 
-**Installation**
-1. Download the latest APK.
-2. Open the downloaded file on your Android device.
-3. Allow installation from this source if prompted.
-4. Install and start exploring Savvy.
+Instead of switching between multiple apps and manually managing everyday tasks, Savvy helps connect them through one intelligent assistant.
 
-[View All Releases](https://github.com/suchir7/Savvy/releases)
+### ✨ What makes Savvy different?
 
-## Table of Contents
+| Experience | What Savvy does |
+|---|---|
+| 🍽️ Choose well | AI-powered food discovery and value-ranked ordering |
+| 🎙️ Speak naturally | Voice and conversational ordering |
+| 🧺 Waste less | Shared pantry tracking and recipe cross-checks |
+| 🛒 Shop smarter | Recipe-to-grocery shopping with pantry awareness |
+| 💰 Save more | Coupon and payment-method optimization |
+| 🤝 Share fairly | Household shopping lists and roommate bill splitting |
 
-- [Problem & Solution](#problem--solution)
-- [Core Features](#core-features)
-- [System Architecture](#system-architecture)
-- [Key Workflows & Diagrams](#key-workflows--diagrams)
-  - [1. AI & Voice Intent → Value-Ranked Ordering](#1-ai--voice-intent--value-ranked-ordering)
-  - [2. Recipe → Smart Pantry Cross-Check → Instamart Cart](#2-recipe--smart-pantry-cross-check--instamart-cart)
-  - [3. Swiggy OAuth 2.0 PKCE & MCP Protocol](#3-swiggy-oauth-20-pkce--mcp-protocol)
-  - [4. Automated Background Intelligence (Cron Jobs)](#4-automated-background-intelligence-cron-jobs)
-- [Multi-Model Free AI Routing](#multi-model-free-ai-routing)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [API Endpoints](#api-endpoints)
-- [Database Schema (16 Tables)](#database-schema-16-tables)
-- [Local Development Setup](#local-development-setup)
-- [Cloud Deployment Guide](#cloud-deployment-guide)
+**One assistant. A smarter kitchen. Better everyday decisions.**
+
+---
+
+## 📱 Download Savvy
+
+Try the Android preview:
+
+**[⬇️ Download the Latest Android APK](https://github.com/suchir7/Savvy/releases/latest)**
+
+For installation instructions and version history, visit [GitHub Releases](https://github.com/suchir7/Savvy/releases).
 
 ---
 
