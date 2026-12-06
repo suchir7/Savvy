@@ -26,6 +26,20 @@
 
 ---
 
+## 📱 Download Savvy for Android
+
+Experience Savvy on your Android device!
+
+[![Download Savvy](https://img.shields.io/github/v/release/suchir7/Savvy?style=for-the-badge&label=Download%20Savvy&color=orange)](https://github.com/suchir7/Savvy/releases/latest)
+
+**Installation**
+1. Download the latest APK.
+2. Open the downloaded file on your Android device.
+3. Allow installation from this source if prompted.
+4. Install and start exploring Savvy.
+
+[View All Releases](https://github.com/suchir7/Savvy/releases)
+
 ## Table of Contents
 
 - [Problem & Solution](#problem--solution)
